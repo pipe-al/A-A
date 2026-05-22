@@ -1,0 +1,176 @@
+{% extends 'core/base.html' %}
+{% block title %}Aliaga & Álvarez Asesoría — Inicio{% endblock %}
+
+{% block content %}
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <p class="hero-label">Minería · Industria · Innovación</p>
+            <h1 class="hero-title">
+                Soluciones <span class="accent">tecnológicas</span><br>
+                para la industria<br>
+                del mañana
+            </h1>
+            <p class="hero-subtitle">
+                Optimizamos operaciones y reducimos costos con tecnología aplicada a la minería e industria, respaldada por asesoría integral y protección legal.
+            </p>
+            <div class="hero-actions">
+                <a href="{% url 'nosotros' %}" class="btn btn-primary">Conócenos</a>
+                <a href="{% url 'contacto' %}" class="btn btn-outline">Contáctanos →</a>
+            </div>
+        </div>
+
+        <!-- SVG Diagram -->
+        <div class="hero-visual">
+            <svg class="hex-diagram" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+                        <stop offset="0%" stop-color="#c87533" stop-opacity="0.3"/>
+                        <stop offset="100%" stop-color="#c87533" stop-opacity="0"/>
+                    </radialGradient>
+                    <filter id="blur-glow">
+                        <feGaussianBlur stdDeviation="3" result="blur"/>
+                        <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                    </filter>
+                </defs>
+
+                <!-- Background glow -->
+                <circle cx="200" cy="200" r="180" fill="url(#glow)"/>
+
+                <!-- Outer ring -->
+                <circle cx="200" cy="200" r="160" fill="none" stroke="#2a3444" stroke-width="1"/>
+                <circle cx="200" cy="200" r="160" fill="none" stroke="#c87533" stroke-width="1" stroke-dasharray="8 16" opacity="0.5">
+                    <animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="30s" repeatCount="indefinite"/>
+                </circle>
+
+                <!-- Mid ring -->
+                <circle cx="200" cy="200" r="110" fill="none" stroke="#2a3444" stroke-width="1"/>
+                <circle cx="200" cy="200" r="110" fill="none" stroke="#c87533" stroke-width="1.5" stroke-dasharray="4 20" opacity="0.7">
+                    <animateTransform attributeName="transform" type="rotate" from="360 200 200" to="0 200 200" dur="20s" repeatCount="indefinite"/>
+                </circle>
+
+                <!-- Center hexagon -->
+                <polygon points="200,150 243,175 243,225 200,250 157,225 157,175" fill="#161c24" stroke="#c87533" stroke-width="2"/>
+                <polygon points="200,162 233,180 233,220 200,238 167,220 167,180" fill="#0d1117" stroke="#c87533" stroke-width="1" opacity="0.5"/>
+
+                <!-- Center text -->
+                <text x="200" y="194" text-anchor="middle" fill="#c87533" font-family="Rajdhani, sans-serif" font-size="13" font-weight="700" letter-spacing="2">A&amp;A</text>
+                <text x="200" y="214" text-anchor="middle" fill="#8899aa" font-family="Rajdhani, sans-serif" font-size="8" letter-spacing="3">ASESORÍA</text>
+
+                <!-- Satellite nodes -->
+                <!-- Top -->
+                <circle cx="200" cy="48" r="22" fill="#161c24" stroke="#c87533" stroke-width="1.5"/>
+                <text x="200" y="52" text-anchor="middle" fill="#aab8c8" font-family="Rajdhani, sans-serif" font-size="7" letter-spacing="1">TECNOLOGÍA</text>
+
+                <!-- Right top -->
+                <circle cx="338" cy="120" r="22" fill="#161c24" stroke="#c87533" stroke-width="1.5"/>
+                <text x="338" y="118" text-anchor="middle" fill="#aab8c8" font-family="Rajdhani, sans-serif" font-size="7">LOGÍSTICA</text>
+                <text x="338" y="128" text-anchor="middle" fill="#aab8c8" font-family="Rajdhani, sans-serif" font-size="7">INTEGRAL</text>
+
+                <!-- Right bottom -->
+                <circle cx="338" cy="280" r="22" fill="#161c24" stroke="#c87533" stroke-width="1.5"/>
+                <text x="338" y="278" text-anchor="middle" fill="#aab8c8" font-family="Rajdhani, sans-serif" font-size="7">PATENTES</text>
+                <text x="338" y="288" text-anchor="middle" fill="#aab8c8" font-family="Rajdhani, sans-serif" font-size="7">LEGALES</text>
+
+                <!-- Bottom -->
+                <circle cx="200" cy="352" r="22" fill="#161c24" stroke="#c87533" stroke-width="1.5"/>
+                <text x="200" y="350" text-anchor="middle" fill="#aab8c8" font-family="Rajdhani, sans-serif" font-size="7">REDUCCIÓN</text>
+                <text x="200" y="360" text-anchor="middle" fill="#aab8c8" font-family="Rajdhani, sans-serif" font-size="7">DE COSTOS</text>
+
+                <!-- Left bottom -->
+                <circle cx="62" cy="280" r="22" fill="#161c24" stroke="#c87533" stroke-width="1.5"/>
+                <text x="62" y="278" text-anchor="middle" fill="#aab8c8" font-family="Rajdhani, sans-serif" font-size="7">MINERÍA</text>
+                <text x="62" y="288" text-anchor="middle" fill="#aab8c8" font-family="Rajdhani, sans-serif" font-size="7">INDUSTRIA</text>
+
+                <!-- Left top -->
+                <circle cx="62" cy="120" r="22" fill="#161c24" stroke="#c87533" stroke-width="1.5"/>
+                <text x="62" y="118" text-anchor="middle" fill="#aab8c8" font-family="Rajdhani, sans-serif" font-size="7">ASESORÍA</text>
+                <text x="62" y="128" text-anchor="middle" fill="#aab8c8" font-family="Rajdhani, sans-serif" font-size="7">EXPERTA</text>
+
+                <!-- Connector lines -->
+                <line x1="200" y1="70" x2="200" y2="150" stroke="#c87533" stroke-width="1" opacity="0.4"/>
+                <line x1="317" y1="131" x2="243" y2="175" stroke="#c87533" stroke-width="1" opacity="0.4"/>
+                <line x1="317" y1="269" x2="243" y2="225" stroke="#c87533" stroke-width="1" opacity="0.4"/>
+                <line x1="200" y1="330" x2="200" y2="250" stroke="#c87533" stroke-width="1" opacity="0.4"/>
+                <line x1="83" y1="269" x2="157" y2="225" stroke="#c87533" stroke-width="1" opacity="0.4"/>
+                <line x1="83" y1="131" x2="157" y2="175" stroke="#c87533" stroke-width="1" opacity="0.4"/>
+
+                <!-- Pulsing dot in center -->
+                <circle cx="200" cy="200" r="4" fill="#c87533">
+                    <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/>
+                    <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+                </circle>
+            </svg>
+        </div>
+    </div>
+</section>
+
+<!-- SCROLL STRIP -->
+<div class="services-strip">
+    <div class="services-scroll">
+        <span>◆</span> Tecnología Minera &nbsp;
+        <span>◆</span> Optimización de Procesos &nbsp;
+        <span>◆</span> Asesoría Integral &nbsp;
+        <span>◆</span> Patentamiento &nbsp;
+        <span>◆</span> Logística Industrial &nbsp;
+        <span>◆</span> Reducción de Costos &nbsp;
+        <span>◆</span> Tecnología Minera &nbsp;
+        <span>◆</span> Optimización de Procesos &nbsp;
+        <span>◆</span> Asesoría Integral &nbsp;
+        <span>◆</span> Patentamiento &nbsp;
+        <span>◆</span> Logística Industrial &nbsp;
+        <span>◆</span> Reducción de Costos &nbsp;
+    </div>
+</div>
+
+<!-- SOBRE NOSOTROS PREVIEW -->
+<div class="home-about-preview">
+    <div class="preview-inner">
+        <div class="reveal">
+            <p class="section-label">Quiénes somos</p>
+            <h2 class="section-title">Tecnología al servicio de la industria</h2>
+            <div class="divider-line"></div>
+            <p class="preview-text">
+                Desarrollamos soluciones tecnológicas aplicadas a la minería y la industria, diseñadas para optimizar operaciones y reducir costos con impacto real en el negocio.
+            </p>
+            <a href="{% url 'nosotros' %}" class="btn btn-primary">Ver más →</a>
+        </div>
+        <div class="reveal" style="animation-delay: 0.2s">
+            <div class="pillar-list">
+                <div class="pillar">
+                    <div class="pillar-num">01 / Expertise</div>
+                    <div class="pillar-title">Soluciones Tecnológicas</div>
+                    <div class="pillar-desc">Aplicadas directamente a las necesidades operacionales de la minería e industria.</div>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-num">02 / Protección</div>
+                    <div class="pillar-title">Patentamiento Legal</div>
+                    <div class="pillar-desc">Acompañamiento en la protección intelectual de instrumentos logísticos innovadores.</div>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-num">03 / Resultado</div>
+                    <div class="pillar-title">Reducción de Costos</div>
+                    <div class="pillar-desc">Optimizamos procesos con foco en eficiencia medible y retorno concreto.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CONTACTO PREVIEW -->
+<div class="home-contact-preview">
+    <div style="max-width:900px; margin:0 auto; text-align:center;">
+        <p class="section-label" style="justify-content:center">Hablemos</p>
+        <h2 class="section-title reveal">¿Tiene un desafío operacional?<br>Estamos para ayudarle.</h2>
+        <p style="color:var(--white-dim); max-width:560px; margin:0 auto 2.5rem; font-size:1.05rem;" class="reveal">
+            Contáctenos y evaluamos juntos cómo nuestras soluciones pueden impactar en su operación.
+        </p>
+        <div class="reveal">
+            <a href="{% url 'contacto' %}" class="btn btn-primary">Escribir ahora</a>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

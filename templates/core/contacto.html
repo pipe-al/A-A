@@ -1,0 +1,56 @@
+{% extends 'core/base.html' %}
+{% block title %}Contacto — Aliaga & Álvarez Asesoría{% endblock %}
+
+{% block content %}
+
+<div class="contacto-hero">
+    <p class="section-label" style="justify-content:center; animation: fadeUp 0.6s ease 0.1s both">Estemos en contacto</p>
+    <h1 class="section-title" style="font-size: clamp(2.2rem, 4vw, 3.5rem); animation: fadeUp 0.6s ease 0.3s both">
+        Contáctenos
+    </h1>
+    <p style="color:var(--white-dim); max-width:580px; margin:0 auto; font-size:1.1rem; animation: fadeUp 0.6s ease 0.5s both">
+        Estamos disponibles para responder sus consultas y evaluar cómo podemos apoyar su operación.
+    </p>
+</div>
+
+<div class="contacto-grid">
+
+    <!-- Email -->
+    <div class="contact-card reveal">
+        <div class="contact-card-icon">✉</div>
+        <div class="contact-card-label">Correo electrónico</div>
+        <div class="contact-card-value">aliaga.alvarez.asesoria@gmail.com</div>
+        <a href="mailto:aliaga.alvarez.asesoria@gmail.com" class="contact-card-link">Enviar mensaje →</a>
+    </div>
+
+    <!-- Teléfono -->
+    <div class="contact-card reveal" style="transition-delay: 0.15s">
+        <div class="contact-card-icon">☎</div>
+        <div class="contact-card-label">Teléfono / WhatsApp</div>
+        <div class="contact-card-value">+56 9 7214 0553</div>
+        <a href="https://wa.me/56972140553" target="_blank" rel="noopener" class="contact-card-link">Abrir WhatsApp →</a>
+    </div>
+
+</div>
+
+<div class="contacto-message">
+    <div style="border-top: 1px solid var(--steel-light); padding-top: 2.5rem;">
+        <p class="section-label reveal">Áreas de consulta</p>
+        <div class="pillar-list reveal" style="max-width:700px">
+            <div class="pillar">
+                <div class="pillar-num">Operaciones</div>
+                <div class="pillar-title">Optimización de procesos industriales y mineros</div>
+            </div>
+            <div class="pillar">
+                <div class="pillar-num">Tecnología</div>
+                <div class="pillar-title">Desarrollo e implementación de soluciones tecnológicas</div>
+            </div>
+            <div class="pillar">
+                <div class="pillar-num">Legal</div>
+                <div class="pillar-title">Asesoría en patentamiento de instrumentos logísticos</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
